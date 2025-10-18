@@ -1,0 +1,6 @@
+venv
+_pycache_/
+*._pyc
+*.pyo
+*.pyd
+.env
